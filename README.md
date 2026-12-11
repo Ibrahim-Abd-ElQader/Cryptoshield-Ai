@@ -30,7 +30,7 @@ Classical ciphers · AES-256-GCM · RSA-2048 · Hashing · Cryptanalysis · AI P
 
 ## ✨ Overview
 
-**CryptoShield** is an interactive workbench that lets you _use_, _break_ and _measure_ cryptography in one place.
+**CryptoShield Ai** is an interactive workbench that lets you _use_, _break_ and _measure_ cryptography in one place.
 
 - **Classical ciphers are implemented by hand** (Caesar, Vigenère, Playfair) with a step-by-step trace, and a **Cryptanalysis Lab** that breaks them.
 - **Modern cryptography** (AES-256-GCM, RSA-2048, SHA-2 family) is built on the vetted `cryptography` library with safe defaults only.
