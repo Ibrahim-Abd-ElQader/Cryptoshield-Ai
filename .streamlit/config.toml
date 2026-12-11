@@ -1,0 +1,63 @@
+# CryptoShield "Intaglio" theme: ink-blue security paper, brass engraving, paper-white text.
+[theme]
+base = "dark"
+primaryColor = "#C9A35B"
+backgroundColor = "#0F1B2D"
+secondaryBackgroundColor = "#16243A"
+textColor = "#EDE6D6"
+borderColor = "#2A3B57"
+linkColor = "#E2C489"
+linkUnderline = false
+
+redColor = "#D9695F"
+orangeColor = "#E8A33D"
+yellowColor = "#E8A33D"
+greenColor = "#5FB3A1"
+blueColor = "#8FB2E0"
+violetColor = "#B29BD8"
+grayColor = "#8C97A8"
+
+codeBackgroundColor = "#0B1524"
+codeTextColor = "#E2C489"
+
+font = "Schibsted Grotesk, Segoe UI, Helvetica, Arial, sans-serif"
+headingFont = "Schibsted Grotesk, Segoe UI, Helvetica, Arial, sans-serif"
+codeFont = "JetBrains Mono, Consolas, monospace"
+baseFontSize = 15
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+headingFontSizes = ["3rem", "1.65rem", "1.3rem", "1.1rem", "1rem", "0.95rem"]
+metricValueFontWeight = 650
+baseRadius = "6px"
+buttonRadius = "6px"
+
+dataframeBorderColor = "#22324B"
+dataframeHeaderBackgroundColor = "#13213A"
+dataframeHeaderTextColor = "#C9BFA8"
+
+[[theme.fontFaces]]
+family = "Schibsted Grotesk"
+url = "app/static/fonts/SchibstedGrotesk.woff2"
+weight = "400 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/JetBrainsMono.woff2"
+weight = "100 800"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#0B1524"
+secondaryBackgroundColor = "#13213A"
+borderColor = "#1E2D45"
+
+[server]
+maxUploadSize = 200
+runOnSave = false
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
